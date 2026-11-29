@@ -10,22 +10,18 @@
   body{background:white;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
   .tela{display:none;flex-direction:column;height:100vh;height:100dvh;min-height:0}
   .tela.ativa{display:flex}
-  .topo-cinza{height:14px;background:#A9A9A9;flex-shrink:0;width:100%}
-  #tela1 .topo-vazio{flex:0 0 46%;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 20px;font-family:'Quicksand',ui-rounded,'SF Pro Rounded',sans-serif}
+    #tela1 .topo-vazio{flex:0 0 46%;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 20px;font-family:'Quicksand',ui-rounded,'SF Pro Rounded',sans-serif}
   .logo-blog{width:min(120px,32vw);height:auto;display:block}
   .rodape-fino{flex-shrink:0;padding:10px 14px 18px;text-align:left;font-size:19px;font-weight:800;line-height:1.15;color:#6f6f6f;box-shadow:none;}
   .rodape-fino small{display:block}
-  .logo-nome{font-size:38px;font-weight:600;letter-spacing:-0.5px;line-height:1;color:#0094DA;font-family:'Quicksand',ui-rounded,'SF Pro Rounded','Segoe UI Rounded',sans-serif}
-  .logo-pill{background:#0094DA;color:white;border-radius:999px;padding:2px 18px 4px;font-size:32px;font-weight:700;letter-spacing:0;line-height:1.1;margin-top:4px;display:inline-block;font-family:'Quicksand',ui-rounded,'SF Pro Rounded','Segoe UI Rounded',sans-serif}
-  .logo-sub{display:none}
-  #tela1 .meio{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:8px;padding:20px 28px 0;width:100%;position:relative;z-index:5;pointer-events:auto}
+        #tela1 .meio{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:8px;padding:20px 28px 0;width:100%;position:relative;z-index:5;pointer-events:auto}
   #tela1 .espaco{flex:1}
   .btn-click{background:#A9A9A9;color:white;border:none;border-radius:999px;flex:1;height:44px;font-size:16px;font-weight:700;font-family:'Quicksand',ui-rounded,'SF Pro Rounded',sans-serif;cursor:pointer;pointer-events:auto;position:relative;z-index:5;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 10px}
   .btn-centro{background:#A9A9A9;color:white;border:none;border-radius:999px;flex:1;height:44px;font-size:16px;font-weight:700;font-family:'Quicksand',ui-rounded,'SF Pro Rounded',sans-serif;cursor:pointer;pointer-events:auto;position:relative;z-index:5;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 10px}
   #btnEmpresas{background:#A9A9A9}
   .btn-click svg,.btn-centro svg{width:20px;height:20px;flex-shrink:0;pointer-events:none}
   #topoEmpresas h1{color:#000;font-size:30px;font-weight:400;letter-spacing:0}
-  #topoEmpresas{background:#D9D9D9;box-shadow:none;padding:10px 14px 8px;min-height:48px}
+  #topoEmpresas{background:#D9D9D9;box-shadow:none;padding:10px 14px 8px;min-height:65px}
   #topoEmpresas .voltar svg path{stroke:#000}
   .pesquisa-empresas{padding:10px 14px 10px;background:#D9D9D9}
   .pesquisa-campo{height:48px;border:1.5px solid #000;border-radius:999px;padding:0 16px;background:#fff;box-shadow:none}
@@ -33,7 +29,7 @@
   .pesquisa-lupa{width:22px;height:22px;color:#000}
   .pesquisa-empresas input{font-size:17px;font-weight:400;color:#000}
   .pesquisa-empresas input::placeholder{color:#555;font-weight:400}
-  .topo-azul{background:white;color:white;display:flex;align-items:center;height:auto;min-height:44px;padding:8px 12px 6px;gap:12px;user-select:none;box-shadow:0 2px 8px rgba(0,0,0,.18);position:relative;z-index:2}
+  .topo-azul{background:white;color:white;display:flex;align-items:center;height:auto;min-height:65px;padding:8px 12px 6px;gap:12px;user-select:none;box-shadow:0 2px 8px rgba(0,0,0,.18);position:relative;z-index:2}
   .voltar{cursor:pointer;display:flex;align-items:center}
   .topo-azul h1{font-size:23px;flex:1;font-weight:900;letter-spacing:-0.5px;color:#A6CC39}
   .form{flex:1;padding:32px 28px 15px;display:flex;flex-direction:column;gap:8px;overflow-y:auto}
@@ -77,30 +73,24 @@
   #statusPub{font-size:16px;font-weight:800;margin-top:10px;word-break:break-word;text-align:center}
   /* LOOP NA ABA EMPRESAS: nunca cobre cabecalho, pesquisa ou outras telas */
   #enviadoMsg{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:20px;font-weight:900;color:#A6CC39;background:white;z-index:9999;display:none;pointer-events:none;}
-  .rodape{height:40px;background:#0094DA;border-radius:26px 26px 0 0;box-shadow:none;flex-shrink:0;position:relative;z-index:10;display:flex;align-items:center;justify-content:center;gap:16px}
-  .rodape-btn{background:none;border:none;color:white;font-size:22px;font-weight:700;display:flex;align-items:center;gap:8px;cursor:pointer;padding:10px 20px;border-radius:999px}
-  .rodape-btn.ativo{background:rgba(255,255,255,.22)}
-  .rodape-btn svg{width:24px;height:24px}
-  .topo-bus{width:44px;height:44px;object-fit:cover;flex-shrink:0;border-radius:6px}
-  .rodape-linha{height:3px;width:110px;background:white;border-radius:999px;flex-shrink:0}
-  .rodape-bus{width:32px;height:32px;object-fit:cover;flex-shrink:0;border-radius:6px}
-  .detro-loader-container{display:inline-flex;align-items:center;justify-content:center}
+  .rodape{height:15px;background:#0195D3;border-radius:26px 26px 0 0;box-shadow:none;flex-shrink:0;position:relative;z-index:10;display:flex;align-items:center;justify-content:center;gap:16px}
+              .detro-loader-container{display:inline-flex;align-items:center;justify-content:center}
   #detro-native-canvas{display:block;width:50px;height:50px}
-  #tela5 .rodape{background:#A6CC39;height:8px;border-radius:8px;box-shadow:0 -3px 8px rgba(0,0,0,.18);margin:0 12px 8px}
+  #tela5 .rodape, #tela6 .rodape{background:#A6CC39;height:15px;border-radius:8px;box-shadow:0 -3px 8px rgba(0,0,0,.18);margin:0 12px 8px}
   #loopEmpresas{flex:1;min-height:0;background:white;display:none;flex-direction:column;justify-content:center;align-items:center;min-height:200px;width:100%}
 
-/* ===== TOPO EMPRESAS: fino + 0,1% maior | azul #0094DA | fluorescente #A6CC39 ===== */
+/* ===== TOPO EMPRESAS: fino + 0,1% maior | azul #0195D3 | fluorescente #A6CC39 ===== */
 #tela5{background:#F7F8FA}
 #topoEmpresas{
-  background:linear-gradient(100deg,#0094DA 0%,#0094DA 42%,#A6CC39 100%) !important;
-  border-radius:0 0 22.22px 22.22px;
-  box-shadow:0 10px 24px rgba(0,148,218,.28),0 3px 8px rgba(0,0,0,.12);
-  padding:10.11px 16px 12.13px !important;
-  min-height:56.62px !important;
+  background:linear-gradient(100deg,#0195D3 0%,#0195D3 42%,#A6CC39 100%) !important;
+  border-radius:0 0 23.33px 23.33px;
+  box-shadow:0 10px 24px rgba(1,149,211,.28),0 3px 8px rgba(0,0,0,.12);
+  padding:10.62px 16px 12.74px !important;
+  min-height:65px !important;
   gap:12px;
   position:relative;z-index:3;
 }
-#topoEmpresas h1{color:#fff !important;font-size:22.24px !important;font-weight:800 !important;letter-spacing:-0.3px;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+#topoEmpresas h1{color:#fff !important;font-size:23.35px !important;font-weight:800 !important;letter-spacing:-0.3px;text-shadow:0 1px 2px rgba(0,0,0,.18)}
 #topoEmpresas .voltar{background:none !important;border:none !important;box-shadow:none !important;width:auto !important;height:auto !important;padding:6px 4px;margin-left:-4px;border-radius:0}
 #topoEmpresas .voltar:active{opacity:.65}
 #topoEmpresas .voltar svg{width:26px;height:20px}
@@ -114,18 +104,18 @@
 
   /* === MESMO TOPO DO EMPRESAS NOS DEMAIS TOPOS (Contato / Publicar / Empresa) === */
   .topo-azul{
-    background:linear-gradient(100deg,#0094DA 0%,#0094DA 42%,#A6CC39 100%) !important;
-    border-radius:0 0 22.22px 22.22px !important;
-    box-shadow:0 10px 24px rgba(0,148,218,.28),0 3px 8px rgba(0,0,0,.12) !important;
-    padding:10.11px 16px 12.13px !important;
-    min-height:56.62px !important;
+    background:linear-gradient(100deg,#0195D3 0%,#0195D3 42%,#A6CC39 100%) !important;
+    border-radius:0 0 23.33px 23.33px !important;
+    box-shadow:0 10px 24px rgba(1,149,211,.28),0 3px 8px rgba(0,0,0,.12) !important;
+    padding:10.62px 16px 12.74px !important;
+    min-height:65px !important;
     height:auto !important;
     gap:12px !important;
     position:relative;z-index:3;
   }
   .topo-azul h1{
     color:#fff !important;
-    font-size:22.24px !important;
+    font-size:23.35px !important;
     font-weight:800 !important;
     letter-spacing:-0.3px !important;
     text-shadow:0 1px 2px rgba(0,0,0,.18) !important;
@@ -139,6 +129,16 @@
   .topo-azul .voltar svg{width:26px !important;height:20px !important}
   .topo-azul .voltar svg path{stroke:#fff !important;stroke-width:7 !important}
 
+
+  /* === TELA ADM: mesmo topo, senha = código do GitHub, ENTRAR fluorescente ao colar === */
+  #telaADM .adm-form{flex:1;padding:0 28px 24px;display:flex;flex-direction:column;gap:0;overflow-y:auto}
+#telaADM .adm-meio{flex:1;display:flex;flex-direction:column;gap:8px;justify-content:center}
+  #telaADM .adm-label{font-size:20px;font-weight:400;letter-spacing:-0.5px}
+  #telaADM .adm-input{border:none;border-bottom:3px solid black;outline:none;font-size:17px;padding:6px 4px;width:100%;font-weight:400;background:white}
+  #btnEntrarAdm{background:#A6CC39;color:white;border:none;height:58px;width:230px;font-size:20px;font-weight:400;cursor:pointer;border-radius:29px;display:block;margin:0 auto;flex-shrink:0}
+    #admErro{font-size:16px;font-weight:400;margin-top:10px;word-break:break-word;text-align:center;color:#c00;display:none}
+  #tela6 .fotos-lista{flex:1;min-height:0;overflow-y:auto}
+  #tela6 .rodape{margin-top:auto}
   /* === PUBLICAR SEM NEGRITO (tudo, menos o cabeçalho) === */
   #tela3 .form *, #tela3 .btn-enviar, #tela3 #statusPub, #tela3 .card, #tela3 .card *{font-weight:400 !important}
   #tela3 .caixa-msg textarea{font-weight:400 !important}
@@ -180,6 +180,24 @@
   <button type="button" class="btn-enviar" id="btnEnviar" onclick="enviar()">ENVIAR</button>
 </div>
 
+
+<div id="telaADM" class="tela">
+  <div class="topo-azul">
+    <span class="voltar" data-voltar="1" onclick="voltarPara1()">
+      <svg width="26" height="20" viewBox="0 0 34 28" fill="none"><path d="M32 14H6M6 14L18 3M6 14L18 25" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    <h1>ADM</h1>
+  </div>
+  <div class="adm-form">
+    <div class="adm-meio">
+      <label class="adm-label" for="senhaAdm">Insira a senha:</label>
+      <input class="adm-input" type="password" id="senhaAdm" placeholder="" autocomplete="off">
+      <p id="admErro"></p>
+    </div>
+    <button type="button" id="btnEntrarAdm">ENTRAR</button>
+  </div>
+</div>
+
 <div id="tela3" class="tela">
   <div class="topo-azul">
     <span class="voltar" data-voltar="1" onclick="voltarPara1()">
@@ -188,8 +206,7 @@
     <h1>Publicar</h1>
   </div>
   <div class="form" id="formPub">
-    <label>Token do GitHub:</label>
-    <input type="password" id="tokenGithub" placeholder="Cole seu token aqui" autocomplete="off">
+    <input type="password" id="tokenGithub" autocomplete="off" style="display:none">
     <label style="margin-top:14px">Foto do ônibus:</label>
     <input type="file" id="pubFoto" accept="image/*" style="display:none">
     <div class="btn-foto" id="btnEscolherFoto"><span>📷</span>TOCAR PARA ESCOLHER FOTO</div>
@@ -240,7 +257,7 @@
     const center = size / 2;
     const radius = 18.38;
     const lineWidth = 4;
-    const color = '#0094DA';
+    const color = '#0195D3';
     function cubicBezier(t) {
       const p1x = 0.4, p1y = 0.0, p2x = 0.2, p2y = 1.0;
       let u = t;
@@ -303,6 +320,7 @@
     <h1 id="tituloEmpresa">Empresa</h1>
   </div>
   <div class="fotos-lista" id="fotosEmpresa"></div>
+  <div class="rodape"></div>
 </div>
 
 <script>
@@ -469,29 +487,53 @@ function voltarEmpresas(){
 document.getElementById("pesquisaEmpresas").addEventListener("input", renderEmpresas);
 
 
-document.getElementById("btnFale").addEventListener("click", abrirFale);
-document.getElementById("btnEmpresas").addEventListener("click", abrirEmpresas);
-document.getElementById("btnEnviar").addEventListener("click", enviar);
-document.getElementById("btnPublicar").addEventListener("click", publicar);
 document.getElementById("btnEscolherFoto").addEventListener("click", ()=>document.getElementById('pubFoto').click());
 document.getElementById("pubFoto").addEventListener("change", function(){ verFoto(this); });
 
-document.querySelectorAll("[data-voltar]").forEach(el=>{ el.addEventListener("click", voltarPara1); });
 
 let toques = 0, timer = null;
 document.getElementById("logo").addEventListener("click", ()=>{
   toques++; clearTimeout(timer); timer = setTimeout(()=>{ toques = 0; }, 800);
-  if(toques==3){ toques = 0; mostrar("tela3"); carregarPub(); }
+  if(toques==3){ toques = 0; mostrar("telaADM"); var s=document.getElementById("senhaAdm"); if(s){ s.value=""; s.focus(); } atualizarBtnAdm(); }
 });
+
+
+// --- ADM: senha = código do GitHub. ENTRAR só fica fluorescente quando colar algo ---
+let tokenAdm = "";
+function atualizarBtnAdm(){
+  var s = document.getElementById("senhaAdm");
+  var b = document.getElementById("btnEntrarAdm");
+  if(!s || !b) return;
+  b.classList.toggle("ativo", s.value.trim().length > 0);
+}
+document.getElementById("senhaAdm").addEventListener("input", function(){ document.getElementById("admErro").style.display="none"; atualizarBtnAdm(); });
+document.getElementById("senhaAdm").addEventListener("paste", function(){ setTimeout(atualizarBtnAdm, 0); });
+document.getElementById("btnEntrarAdm").addEventListener("click", async function(){
+  var senha = document.getElementById("senhaAdm").value.trim();
+  var erro = document.getElementById("admErro");
+  var btn = document.getElementById("btnEntrarAdm");
+  if(!senha){ erro.textContent = "Cole o código do GitHub primeiro!"; erro.style.display = "block"; return; }
+  var formatoToken = /^((ghp_|gho_|ghu_|ghs_|ghr_|ghx_)[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{22}_[A-Za-z0-9_]{59})$/;
+  function entrar(){ tokenAdm = senha; document.getElementById("tokenGithub").value = senha; document.getElementById("senhaAdm").value = ""; if(typeof atualizarBtnAdm === "function") atualizarBtnAdm(); erro.style.display = "none"; mostrar("tela3"); carregarPub(); }
+  function barrar(){ erro.textContent = "Código incorreto. Cole o código certo do GitHub e tente de novo."; erro.style.display = "block"; document.getElementById("senhaAdm").value = ""; document.getElementById("senhaAdm").focus(); if(typeof atualizarBtnAdm === "function") atualizarBtnAdm(); }
+  if(!formatoToken.test(senha)){ barrar(); return; }
+  btn.disabled = true; var textoAntes = btn.textContent; btn.textContent = "Verificando...";
+  try{ var resp = await fetch("https://api.github.com/user", { headers: { "Authorization": "Bearer " + senha, "Accept": "application/vnd.github+json" } });
+    if(resp.ok){ entrar(); } else if(resp.status === 401 || resp.status === 403){ barrar(); } else { entrar(); }
+  }catch(e){ entrar(); } finally{ btn.disabled = false; btn.textContent = textoAntes; }
+});
+document.getElementById("senhaAdm").addEventListener("keydown", function(e){ if(e.key === "Enter"){ document.getElementById("btnEntrarAdm").click(); } });
 
 function enviar(){
   let nome = document.getElementById("nome").value.trim();
   let assunto = document.getElementById("assunto").value.trim();
   let msg = document.getElementById("mensagem").value.trim();
-  if(!nome || !msg){ alert("Preenche o nome e a mensagem!"); return; }
+  if(!nome){ alert("Preenche o nome!"); document.getElementById("nome").focus(); return; }
+  if(!assunto){ alert("Preenche o assunto!"); document.getElementById("assunto").focus(); return; }
+  if(!msg){ alert("Preenche a mensagem!"); document.getElementById("mensagem").focus(); return; }
   const emailDestino = "sacnigphotobus@gmail.com";
-  const assuntoEmail = encodeURIComponent((assunto || "Contato") + " - " + nome);
-  const corpoEmail = encodeURIComponent("Nome: " + nome + "\nAssunto: " + (assunto || "-") + "\n\nMensagem:\n" + msg);
+  const assuntoEmail = encodeURIComponent(assunto + " - " + nome);
+  const corpoEmail = encodeURIComponent("Nome: " + nome + "\nAssunto: " + assunto + "\n\nMensagem:\n" + msg);
   window.location.href = "mailto:" + emailDestino + "?subject=" + assuntoEmail + "&body=" + corpoEmail;
   document.getElementById("nome").value = "";
   document.getElementById("assunto").value = "";
@@ -526,7 +568,7 @@ function verFoto(input){
 }
 async function publicar(){
   const status = document.getElementById("statusPub");
-  const token = document.getElementById("tokenGithub").value.trim();
+  const token = (document.getElementById("tokenGithub").value.trim() || tokenAdm);
   const empresa = document.getElementById("pubEmpresa").value;
   const legenda = document.getElementById("pubTexto").value;
   if(!token){ alert("Cola o Token do GitHub primeiro!"); return; }
